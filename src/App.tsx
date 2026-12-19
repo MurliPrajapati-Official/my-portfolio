@@ -150,8 +150,8 @@ const Hero = () => (
     <motion.img
       src="/murliprajapati.webp"
       alt="Murli Prajapati"
-      width={721}
-      height={721}
+      width={150}
+      height={150}
       fetchPriority="high"
       initial={{ opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
